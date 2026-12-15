@@ -1,3 +1,3 @@
-New in the crew: **Titan Rebel 3.1.2-rebel.1**, the official Avolites Titan module with expressions on every field of every action and feedback, a Set connection settings action, configurable polling, desk presets and action recorder support. Pre-release, not yet tested on a real console.
+Titan Rebel updated to **3.1.2-rebel.2**: playback level up/down (follows the desk), a name, active and picture variable per playback, a Playback active feedback, and presets per playback showing the console's picture or name (rotary -5% / +5% and +/- buttons). Pictures now show on Companion 5 in these presets without hand setup.
 
-Everything else as v1.3.10 (SQ Rebel 4.0.0-rc1-grid.5). Use **Modules → Import offline module bundle**.
+Everything else as v1.3.11. Use **Modules → Import offline module bundle**.

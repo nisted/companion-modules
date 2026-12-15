@@ -13,7 +13,7 @@ own; this repo only builds them together, for installing everything on a rig in 
 | Akai APC surface (all models) | [companion-surface-akai-apc](https://github.com/nisted/companion-surface-akai-apc) |
 | Roland V-160HD rebel (Input 1-20 everywhere, named or low-level commands, paced polling, presets; pre-release) | [companion-module-roland-v160hd, `rebel` branch](https://github.com/nisted/companion-module-roland-v160hd/tree/rebel) |
 | OSCPoint rebel (several PowerPoint machines in one connection, main/backup sync, [OSCPoint Droid](https://github.com/nisted/oscpoint-droid/releases/latest); pre-release) | [companion-module-zinc-oscpoint, `rebel-point` branch](https://github.com/nisted/companion-module-zinc-oscpoint/tree/rebel-point) |
-| Avolites Titan rebel (expressions on every field, Set connection settings, desk presets; pre-release, untested on a console) | [companion-module-avolites-titan, `rebel` branch](https://github.com/nisted/companion-module-avolites-titan/tree/rebel) |
+| Avolites Titan rebel (expressions on every field, Set connection settings, playback names/pictures/levels presets; pre-release) | [companion-module-avolites-titan, `rebel` branch](https://github.com/nisted/companion-module-avolites-titan/tree/rebel) |
 | Comms Remote (mic mute and volume box, OSC) | [companion-module-comms-remote](https://github.com/nisted/companion-module-comms-remote) |
 | Comms Remote surface (the box's 3x2 touch grid, USB) | [companion-surface-comms-remote](https://github.com/nisted/companion-surface-comms-remote) |
 
