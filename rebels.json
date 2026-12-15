@@ -18,6 +18,12 @@
 			"fork": "nisted/companion-module-roland-v160hd",
 			"upstream": "bitfocus/companion-module-roland-v160hd",
 			"rebelBranch": "rebel"
+		},
+		{
+			"name": "Avolites Titan (expressions on every field rebel)",
+			"fork": "nisted/companion-module-avolites-titan",
+			"upstream": "bitfocus/companion-module-avolites-titan",
+			"rebelBranch": "rebel"
 		}
 	]
 }
